@@ -1,7 +1,5 @@
 ## Hey!
-Hi! My name is Hernandes Peres, and I am an Agronomy🌱 graduate student at the Federal University of Viçosa, Brazil. 
-
-Since 2022, I have been associated with the Biometrics and Quantitative Genetics Lab🧬. 
+My name is Hernandes and I am a PhD student at the University of Florida, at the Sweet Corn and Potato Lab.
 
 My main research interests lie in the use and application of statistical genetics and genomic tools to enhance genetic gain in breeding programs.
 
